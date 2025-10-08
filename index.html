@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>HomePage</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<!-- <style>body{opacity: 0;}</style> -->
+	<link rel="stylesheet" href="css/style.min.css?_v=20251008205146">
+	<link rel="icon" type="image/png" href="img/favicons/favicon-96x96.webp" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="img/favicons/favicon.svg" />
+	<link rel="shortcut icon" href="img/favicons/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.webp" />
+	<link rel="manifest" href="img/favicons/site.webmanifest" />
+	<!-- <meta name="robots" content="noindex, nofollow"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- link for font cabinet gratesk-->
+	<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@300,400,500,700,800&display=swap&_v=20251008205146" rel="stylesheet">
+</head>
+<div id="popup-profile" aria-hidden="true" class="popup">
+	<div class="popup__wrapper">
+		<div class="popup__content">
+			<button data-close type="button" class="popup__close">
+				<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+					<path d="M15.5492 1.79917C16.2814 1.06694 17.4686 1.06694 18.2008 1.79917C18.9331 2.5314 18.9331 3.71859 18.2008 4.45082L12.7069 9.94475C12.6764 9.97525 12.6764 10.0247 12.7069 10.0552L18.2008 15.5492C18.9331 16.2814 18.9331 17.4686 18.2008 18.2008C17.4686 18.9331 16.2814 18.9331 15.5492 18.2008L10.0552 12.7069C10.0247 12.6764 9.97525 12.6764 9.94475 12.7069L4.45082 18.2008C3.71859 18.9331 2.5314 18.9331 1.79917 18.2008C1.06694 17.4686 1.06694 16.2814 1.79917 15.5492L7.29312 10.0552C7.32362 10.0247 7.32362 9.97525 7.29312 9.94475L1.79917 4.45082C1.06694 3.71859 1.06694 2.5314 1.79917 1.79917C2.5314 1.06694 3.71859 1.06694 4.45082 1.79917L9.94475 7.29312C9.97525 7.32362 10.0247 7.32362 10.0552 7.29312L15.5492 1.79917Z" fill="#375b68" />
+				</svg>
+			</button>
+			<div class="popup__text">
+				<form action="#" class="popup__form form">
+					<div class="form__name-input">
+						<input autocomplete="off" type="text" name="form[]" data-error="Error" placeholder="Your name" class="input">
+					</div>
+					<div class="form__mail-input">
+						<input data-error="Incorrect email entered" data-required="email" type="text" name="form[]" placeholder="Your email" class="input">
+					</div>
+					<div class="form__line">
+						<input autocomplete="off" type="password" name="form[]" value="123456" placeholder="Your name" class="input">
+						<button class="form__viewpass" type="button"></button>
+					</div>
+					<button type="submit" class="form__btn-send">Send</button>
+				</form>
+			</div>
+		</div>
+	</div>
+</div>
+
+<body>
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__menu menu">
+					<nav class="menu__body">
+						<ul class="menu__list">
+							<li class="menu__item"><a href="index.html" class="menu__link menu__link-icon">Home</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">About</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">Payment</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">Catalog</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">Shop</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">Blog</a></li>
+						</ul>
+					</nav>
+					<button type="button" class="menu__icon icon-menu"><span></span></button>
+				</div>
+				<div class="header__info-items">
+					<a href="cart.html" class="header__btn-buscket" id="js-cart-link" aria-label="Перейти в корзину">
+						<div class="header__image-item header__image-item-buscket">
+							<img src="img/header/shopping.svg" alt="Иконка корзины" class="header__image">
+						</div>
+						<span class="header__cart-count" id="js-cart-count" aria-live="polite">0</span>
+					</a>
+					<a href="#" data-popup="#popup-profile" class="header__btn-profile">
+						<div class="header__image-item header__image-item-profile">
+							<img src="img/header/profile.svg" alt="Иконка профиля" class="header__image">
+						</div>
+					</a>
+					<button type="button" class="header__btn-lang" id="profileBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="profileMenu" aria-label="Open langs menu">
+						<div class="header__image-item header__image-item-lang">
+							<img src="img/header/language.svg" alt="The icon of globe" class="header__image">
+						</div>
+						<ul class="header__sub-menu" id="profileMenu" role="menu" aria-label="Меню профиля" data-open="false">
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">Russian</a>
+							</li>
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">French</a>
+							</li>
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">German</a>
+							</li>
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">Italian</a>
+							</li>
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">Spanish</a>
+							</li>
+						</ul>
+					</button>
+				</div>
+			</div>
+		</header>
+		<main class="page">
+			<div class="comfort">
+				<div class="comfort__bg-header">
+					<img src="img/main/0-comfort/bg-comfort-1.webp" alt="The picture of background" class="comfort__image-bg-header">
+				</div>
+				<div class="comfort__container">
+					<div class="comfort__titles">
+						<div class="comfort__title">
+							<h1>Dream in comfort</h1>
+						</div>
+						<div class="comfort__text">
+							<p>Creating your perfect sleep sanctuary with us</p>
+						</div>
+						<a href="#" class="comfort__btn-shop btn-shop">
+							<div class="btn-shop__shop-item">
+								<img src="img/main/0-comfort/btn-shop.svg" alt="The icon of shop's button" class="btn-shop__image-shop">
+							</div>
+						</a>
+					</div>
+					<div class="comfort__image-item">
+						<img src="img/main/0-comfort/pillow-pic.webp" alt="The picture of beautiful pillow" class="comfort__image">
+					</div>
+				</div>
+			</div>
+			<div class="widjets">
+				<div class="widjets__container">
+					<div class="widjets__card-items">
+						<div class="widjets__card-item">
+							<div class="card-widjet">
+								<div class="card-widjet__content">
+									<div class="card-widjet__image-item">
+										<img src="img/main/1-widjets/healtysleep.svg" alt="The picture of round icon" class="card-widjet__image">
+									</div>
+									<div class="card-widjet__body">
+										<div class="card-widjet__title">
+											<h2>healthy sleep</h2>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="widjets__card-item">
+							<div class="card-widjet">
+								<div class="card-widjet__content">
+									<div class="card-widjet__image-item">
+										<img src="img/main/1-widjets/cotton.svg" alt="The picture of round icon" class="card-widjet__image">
+									</div>
+									<div class="card-widjet__body">
+										<div class="card-widjet__title">
+											<h2>100%cotton</h2>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="widjets__card-item">
+							<div class="card-widjet">
+								<div class="card-widjet__content">
+									<div class="card-widjet__image-item">
+										<img src="img/main/1-widjets/tailoring.svg" alt="The picture of round icon" class="card-widjet__image">
+									</div>
+									<div class="card-widjet__body">
+										<div class="card-widjet__title">
+											<h2>best tailoring</h2>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="widjets__card-item">
+							<div class="card-widjet">
+								<div class="card-widjet__content">
+									<div class="card-widjet__image-item">
+										<img src="img/main/1-widjets/soft.svg" alt="The picture of round icon" class="card-widjet__image">
+									</div>
+									<div class="card-widjet__body">
+										<div class="card-widjet__title">
+											<h2>best tailoring</h2>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<section class="about">
+				<div class="about__main-title main-title">
+					<div class="main-title__title">
+						<h2>Our Shop</h2>
+					</div>
+				</div>
+				<div class="about__content">
+					<div class="about__info">
+						<div class="about__title">
+							<h3>About sleepy shop</h3>
+						</div>
+						<div class="about__text">
+							<p>
+								Sleepy is the perfect bedding store for anyone looking to give their bedroom a makeover. With a
+								wide selection of linens including sheets, duvet covers, quilts and pillow cases, they have
+								something to suit every taste.
+							</p>
+							<p>
+								They offer several color options, patterns and textures so that you can create the perfect
+								ambience in your bedroom. Their quality is second to none, with materials well.
+							</p>
+						</div>
+						<a href="#" class="about__link">read more</a>
+					</div>
+					<div class="about__image-item">
+						<img src="img/main/2-about/pillow-clowds.webp" alt="The picture of beautiful pillow and clowds" class="about__image">
+					</div>
+				</div>
+			</section>
+			<div class="catalog">
+				<div class="catalog__container">
+					<div class="catalog__main-title main-title">
+						<div class="main-title__title main-title__title_catalog">
+							<h2>Our Catalogue</h2>
+						</div>
+					</div>
+					<div data-tabs class="tabs">
+						<nav data-tabs-titles class="tabs__navigation">
+							<button type="button" class="tabs__title _tab-active">
+								<div class="tabs__icon-item">
+									<img src="img/main/3-catalog/pillow.svg" alt="The icon of pillow" class="tabs__icon">
+								</div>
+							</button>
+							<button type="button" class="tabs__title">
+								<div class="tabs__icon-item">
+									<img src="img/main/3-catalog/bed-sheets.svg" alt="The icon of bed sheets" class="tabs__icon">
+								</div>
+							</button>
+							<button type="button" class="tabs__title">
+								<div class="tabs__icon-item">
+									<img src="img/main/3-catalog/mattress.svg" alt="The icon of mattress" class="tabs__icon">
+								</div>
+							</button>
+							<button type="button" class="tabs__title">
+								<div class="tabs__icon-item">
+									<img src="img/main/3-catalog/duvet.svg" alt="The icon of duvet" class="tabs__icon">
+								</div>
+							</button>
+						</nav>
+						<div data-tabs-body class="tabs__content">
+							<div class="tabs__body">
+								<div class="tabs__title-item">
+									<h3>our pillows</h3>
+								</div>
+								<div class="tabs__text">
+									<p>
+										Our pillows have made a name for themselves with regard to comfort and quality. Crafted
+										from plush fibers like bamboo and premium goose down, they make sure you drift off to
+										sleep in no time. Specially designed with advanced technology, our pillows contours
+										perfectly to your body, giving you just the right amount of support for perfect
+										alignment throughout the night. Held on pedestals for its breathability, coolness and
+										durability, these state-of-the-art pillows are the perfect way to end each day.
+									</p>
+								</div>
+								<div class="tabs__card-items">
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/image-1.webp" alt="The picture of beautiful pillow" class="card-tab__image">
+												</div>
+												<div class="card-tab__body">
+													<div class="card-tab__title">
+														<h4></h4>
+													</div>
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/image-2.webp" alt="The picture of beautiful pillow" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/image-3.webp" alt="The picture of beautiful pillow" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/image-4.webp" alt="The picture of beautiful pillow" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/image-5.webp" alt="The picture of beautiful pillow" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+								</div>
+								<!--
+								<div class="tabs__slider swiper">
+									<div class="tabs__wrapper swiper-wrapper">
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/image-1.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/image-2.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/image-3.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/image-4.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/image-5.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+									</div>
+								</div>
+								-->
+							</div>
+							<div class="tabs__body">
+								<div class="tabs__title-item">
+									<h3>our bed sheets</h3>
+								</div>
+								<div class="tabs__text">
+									<p>
+										Our masks have made a name for themselves with regard to comfort and quality. Crafted
+										from plush fibers like bamboo and premium goose down, they make sure you drift off to
+										sleep in no time. Specially designed with advanced technology, our masks contours
+										perfectly to your body, giving you just the right amount of support for perfect
+										alignment throughout the night. Held on pedestals for its breathability, coolness and
+										durability, these state-of-the-art pillows are the perfect way to end each day.
+									</p>
+								</div>
+								<div class="tabs__card-items">
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mask-1.webp" alt="The picture of beautiful sleeping mask" class="card-tab__image">
+												</div>
+												<div class="card-tab__body">
+													<div class="card-tab__title">
+														<h4></h4>
+													</div>
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mask-2.webp" alt="The picture of beautiful sleeping mask" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mask-3.webp" alt="The picture of beautiful sleeping mask" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mask-4.webp" alt="The picture of beautiful sleeping mask" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mask-5.webp" alt="The picture of beautiful sleeping mask" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+								</div>
+								<!--
+								<div class="tabs__slider swiper">
+									<div class="tabs__wrapper swiper-wrapper">
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mask-1.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mask-2.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mask-3.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mask-4.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mask-5.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+									</div>
+								</div>
+								-->
+							</div>
+							<div class="tabs__body">
+								<div class="tabs__title-item">
+									<h3>our mattress</h3>
+								</div>
+								<div class="tabs__text">
+									<p>
+										Our mattress have made a name for themselves with regard to comfort and quality.
+										Crafted
+										from plush fibers like bamboo and premium goose down, they make sure you drift off to
+										sleep in no time. Specially designed with advanced technology, our mattress contours
+										perfectly to your body, giving you just the right amount of support for perfect
+										alignment throughout the night. Held on pedestals for its breathability, coolness and
+										durability, these state-of-the-art pillows are the perfect way to end each day.
+									</p>
+								</div>
+								<div class="tabs__card-items">
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mattrass-1.webp" alt="The picture of beautiful mattrass" class="card-tab__image">
+												</div>
+												<div class="card-tab__body">
+													<div class="card-tab__title">
+														<h4></h4>
+													</div>
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mattrass-2.webp" alt="The picture of beautiful mattrass" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mattrass-3.webp" alt="The picture of beautiful mattrass" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mattrass-4.webp" alt="The picture of beautiful mattrass" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/mattrass-5.webp" alt="The picture of beautiful mattrass" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+								</div>
+								<!--
+								<div class="tabs__slider swiper">
+									<div class="tabs__wrapper swiper-wrapper">
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mattrass-1.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mattrass-2.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mattrass-3.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mattrass-4.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/mattrass-5.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+									</div>
+								</div>
+								-->
+							</div>
+							<div class="tabs__body">
+								<div class="tabs__title-item">
+									<h3>our duvet</h3>
+								</div>
+								<div class="tabs__text">
+									<p>
+										Our duvets have made a name for themselves with regard to comfort and quality. Crafted
+										from plush fibers like bamboo and premium goose down, they make sure you drift off to
+										sleep in no time. Specially designed with advanced technology, our duvets contours
+										perfectly to your body, giving you just the right amount of support for perfect
+										alignment throughout the night. Held on pedestals for its breathability, coolness and
+										durability, these state-of-the-art pillows are the perfect way to end each day.
+									</p>
+								</div>
+								<div class="tabs__card-items">
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/duvet-1.webp" alt="The picture of beautiful duvet" class="card-tab__image">
+												</div>
+												<div class="card-tab__body">
+													<div class="card-tab__title">
+														<h4></h4>
+													</div>
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/duvet-2.webp" alt="The picture of beautiful duvet" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/duvet-3.webp" alt="The picture of beautiful duvet" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/duvet-4.webp" alt="The picture of beautiful duvet" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="tabs__item">
+										<div class="card-tab">
+											<a href="#" class="card-tab__link">
+												<div class="card-tab__image-item">
+													<img src="img/main/3-catalog/duvet-5.webp" alt="The picture of beautiful duvet" class="card-tab__image">
+												</div>
+											</a>
+										</div>
+									</div>
+								</div>
+								<!--
+								<div class="tabs__slider swiper">
+									<div class="tabs__wrapper swiper-wrapper">
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/duvet-1.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/duvet-2.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/duvet-3.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/duvet-4.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+										<div class="tabs__slide slide-tabs swiper-slide">
+											<div class="slide-tabs__image-item">
+												<img src="img/main/3-catalog/duvet-5.webp" alt="The picture of beautiful pillow"
+													class="slide-tabs__image">
+											</div>
+										</div>
+									</div>
+								</div>
+								-->
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="save-up">
+				<!--
+				<div class="save-up__image-bg-item">
+					<img src="img/main/4-save/bg.webp" alt="The picture of beautiful pillow" class="save-up__image-bg">
+				</div>
+				-->
+				<div class="save-up__container">
+					<div class="save-up__main-title main-title">
+						<div class="main-title__title main-title__title_save-up">
+							<h2>Save Up</h2>
+						</div>
+					</div>
+					<div class="save-up__info">
+						<div class="save-up__image-item">
+							<img src="img/main/4-save/pillow.webp" alt="The picture of beautiful pillow" class="save-up__image">
+						</div>
+						<div class="save-up__info-items">
+							<div class="save-up__content">
+								<div class="save-up__title">
+									<h2>save up to 70% Off</h2>
+								</div>
+								<div class="save-up__text">
+									<p>
+										Our pillows are the perfect way to improve your sleep quality, and now there's even more
+										incentive to upgrade with our 70% off offer! Get cozy with a premium pillow that is soft,
+										supportive, and durable enough to last for years
+									</p>
+								</div>
+							</div>
+							<a href="#" class="save-up__btn-shop btn-shop btn-shop_save-up">
+								<div class="btn-shop__shop-item">
+									<img src="img/main/4-save/button-white.svg" alt="The icon of shop's button" class="btn-shop__image-shop">
+								</div>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="our-blog">
+				<div class="our-blog__container">
+					<div class="our-blog__main-title main-title">
+						<div class="main-title__title main-title__title_blog">
+							<h2>Our Blog</h2>
+						</div>
+					</div>
+					<div class="our-blog__slider swiper">
+						<div class="our-blog__wrapper swiper-wrapper">
+							<div class="our-blog__slide slide-our-blog swiper-slide">
+								<div class="slide-our-blog__info">
+									<div class="slide-our-blog__content">
+										<div class="slide-our-blog__title">
+											<h3>benefits of good pellow</h3>
+										</div>
+										<div class="slide-our-blog__text">
+											<p>
+												There has long been speculation about the impact that sleeping on a quality pillow
+												and seeing your dreams have on each other. Some people believe that when you sleep
+												on good pillows, it allows dream energy to flow freely, allowing for clearer and
+												more vivid dreams. Others maintain that a good night's sleep is simply not possible
+												without a comfortable and supportive pillow
+											</p>
+										</div>
+										<a href="#" class="slide-our-blog__btn-read">read more</a>
+									</div>
+									<div class="slide-our-blog__image-item">
+										<img src="img/main/5-blog/image-2.webp" alt="The picture of beautiful pillow" class="slide-our-blog__image">
+									</div>
+								</div>
+							</div>
+							<div class="our-blog__slide slide-our-blog swiper-slide">
+								<div class="slide-our-blog__info">
+									<div class="slide-our-blog__content">
+										<div class="slide-our-blog__title">
+											<h3>benefits of good mask</h3>
+										</div>
+										<div class="slide-our-blog__text">
+											<p>
+												There has long been speculation about the impact that sleeping on a quality sleep
+												mask
+												and seeing your dreams have on each other. Some people believe that when you sleep
+												on good sleep masks, it allows dream energy to flow freely, allowing for clearer and
+												more vivid dreams. Others maintain that a good night's sleep is simply not possible
+												without a comfortable and supportive sleep mask
+											</p>
+										</div>
+										<a href="#" class="slide-our-blog__btn-read">read more</a>
+									</div>
+									<div class="slide-our-blog__image-item">
+										<img src="img/main/5-blog/image-1.webp" alt="The picture of beautiful pillow" class="slide-our-blog__image">
+									</div>
+								</div>
+							</div>
+							<div class="our-blog__slide slide-our-blog swiper-slide">
+								<div class="slide-our-blog__info">
+									<div class="slide-our-blog__content">
+										<div class="slide-our-blog__title">
+											<h3>benefits of good matrrass</h3>
+										</div>
+										<div class="slide-our-blog__text">
+											<p>
+												There has long been speculation about the impact that sleeping on a quality matrrass
+												and seeing your dreams have on each other. Some people believe that when you sleep
+												on good matrrasses, it allows dream energy to flow freely, allowing for clearer and
+												more vivid dreams. Others maintain that a good night's sleep is simply not possible
+												without a comfortable and supportive matrrass
+											</p>
+										</div>
+										<a href="#" class="slide-our-blog__btn-read">read more</a>
+									</div>
+									<div class="slide-our-blog__image-item">
+										<img src="img/main/5-blog/image-4.webp" alt="The picture of beautiful pillow" class="slide-our-blog__image">
+									</div>
+								</div>
+							</div>
+							<div class="our-blog__slide slide-our-blog swiper-slide">
+								<div class="slide-our-blog__info">
+									<div class="slide-our-blog__content">
+										<div class="slide-our-blog__title">
+											<h3>benefits of good duvet</h3>
+										</div>
+										<div class="slide-our-blog__text">
+											<p>
+												There has long been speculation about the impact that sleeping on a quality duvet
+												and seeing your dreams have on each other. Some people believe that when you sleep
+												on good duvets, it allows dream energy to flow freely, allowing for clearer and
+												more vivid dreams. Others maintain that a good night's sleep is simply not possible
+												without a comfortable and supportive duvet
+											</p>
+										</div>
+										<a href="#" class="slide-our-blog__btn-read">read more</a>
+									</div>
+									<div class="slide-our-blog__image-item">
+										<img src="img/main/5-blog/image-3.webp" alt="The picture of beautiful pillow" class="slide-our-blog__image">
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="our-blog__dotts-pagination"></div>
+						<div class="our-blog__controlls">
+							<button type="button" class="our-blog__arrow our-blog__arrow--left">
+								<div class="our-blog__icon-item">
+									<img src="img/main/5-blog/arrow-left.svg" alt="The icon of left arrow icon" class="our-blog__icon">
+								</div>
+							</button>
+							<button type="button" class="our-blog__arrow our-blog__arrow--right">
+								<div class="our-blog__icon-item">
+									<img src="img/main/5-blog/arrow-right.svg" alt="The icon of right arrow icon" class="our-blog__icon">
+								</div>
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="subscribe">
+				<div class="subscribe__container">
+					<div class="subscribe__content">
+						<div class="subscribe__title">
+							<h2>Subscribe to get the latest news about us</h2>
+						</div>
+						<div class="subscribe__text">
+							<p>Sign up for our newsletter & knowing about offers We never spam your inbox, so don't worry.</p>
+						</div>
+						<form class="subscribe__form-sub form-sub">
+							<div class="form-sub__mail-input">
+								<div class="form-sub__icon-item">
+									<img src="img/main/6-search/mail-icon.webp" alt="The picture of email icon " class="form-sub__icon">
+								</div>
+								<input data-error="Incorrect email entered" data-required="email" type="text" name="form[]" placeholder="Enter your email" class="input-sub">
+							</div>
+							<button type="submit" class="form-sub__button-sub">
+								<div class="form-sub__image-item">
+									<img src="img/main/6-search/btn-subcsribe.webp" alt="The icon of shop's button" class="form-sub__image">
+								</div>
+							</button>
+						</form>
+						<!--
+						<a href="#" class="subscribe__btn-shop btn-shop btn-shop_sub">
+							<div class="btn-shop__shop-item">
+								<img src="img/main/6-search/btn-subcsribe.webp" alt="The icon of shop's button"
+									class="btn-shop__image-shop">
+							</div>
+						</a>
+						-->
+					</div>
+				</div>
+			</div>
+		</main>
+		<footer class="footer">
+			<div class="footer__image-item">
+				<img src="img/footer/footer-bg.webp" alt="The picture of footers background" class="footer__image">
+			</div>
+			<div class="footer__container">
+				<div class="footer__card-items">
+					<div class="footer__card-item">
+						<div class="card-widget">
+							<div class="card-widget__title">
+								<h2>About</h2>
+							</div>
+							<div class="card-widget__body">
+								<ul class="card-widget__list">
+									<li><a href="error.html" class="card-widget__link">Our Story</a></li>
+									<li><a href="error.html" class="card-widget__link">Our Impact</a></li>
+									<li><a href="error.html" class="card-widget__link"><span>FAQ</span></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__card-item">
+						<div class="card-widget">
+							<div class="card-widget__title">
+								<h2>Customer recourses</h2>
+							</div>
+							<div class="card-widget__body">
+								<ul class="card-widget__list">
+									<li><a href="error.html" class="card-widget__link">E-Catalog</a></li>
+									<li><a href="error.html" class="card-widget__link">Request Catalog</a></li>
+									<li><a href="error.html" class="card-widget__link">Support</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__card-item">
+						<div class="card-widget">
+							<div class="card-widget__title">
+								<h2>Services</h2>
+							</div>
+							<div class="card-widget__body">
+								<ul class="card-widget__list">
+									<li><a href="error.html" class="card-widget__link">Delivery & Shipping</a></li>
+									<li><a href="error.html" class="card-widget__link">Returns</a></li>
+									<li><a href="error.html" class="card-widget__link">Guarantee</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__card-item">
+						<div class="card-widget">
+							<div class="card-widget__title">
+								<h2>Address</h2>
+							</div>
+							<div class="card-widget__body">
+								<ul class="card-widget__list">
+									<li>
+										<a href="#" class="card-widget__link card-widget__link_map card-widget__link_map-col">12 Jhon
+											Avenue #2, New York</a>
+									</li>
+									<li>
+										<a href="mailto:sleepy@shop.com" class="card-widget__link card-widget__link_mail card-widget__link_mail-col">sleepy@shop.com</a>
+									</li>
+									<li>
+										<a href="tel:483539999594" class="card-widget__link card-widget__link_phone card-widget__link_phone-col">+48 353
+											999-95-94</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer__socials socials">
+					<div class="socials__title">
+						<h3>Social Media:</h3>
+					</div>
+					<ul class="socials__list">
+						<li>
+							<a href="https://www.linkedin.com/feed/" class="socials__link">
+								<div class="socials__image-item">
+									<img src="img/footer/linked.svg" alt="The icon of linkedin company" class="socials__image">
+								</div>
+								<div class="socials__image-item-col">
+									<img src="img/footer/linked-col.svg" alt="The icon of linkedin company" class="socials__image-col">
+								</div>
+							</a>
+						</li>
+						<li>
+							<a href="https://ru.pinterest.com/" class="socials__link">
+								<div class="socials__image-item">
+									<img src="img/footer/pinterest.svg" alt="The icon of pinterest company" class="socials__image">
+								</div>
+								<div class="socials__image-item-col">
+									<img src="img/footer/pinterest-col.svg" alt="The icon of pinterest company" class="socials__image-col">
+								</div>
+							</a>
+						</li>
+						<li>
+							<a href="https://www.instagram.com/" class="socials__link">
+								<div class="socials__image-item">
+									<img src="img/footer/instagram.svg" alt="The icon of instagram company" class="socials__image">
+								</div>
+								<div class="socials__image-item-col">
+									<img src="img/footer/instagram-col.svg" alt="The icon of instagram company" class="socials__image-col">
+								</div>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer__copywrites copywrites">
+				<div class="copywrites__info copywrites__info_create">
+					<div class="copywrites__text copywrites__text_create">
+						<p>Created by</p>
+					</div>
+					<a href="https://ganicus8098.github.io/my-portfo/" class="copywrites__link">
+						<div class="copywrites__image-item">
+							<img src="img/footer/wsd-logo.svg" alt="The picture of Web-site development company's logo" class="copywrites__image">
+						</div>
+					</a>
+				</div>
+				<div class="copywrites__info">
+					<div class="copywrites__text">
+						<p>Copyright 2025 Sleepy Shop . All Rights Reserved.</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+	<script src="js/app.min.js?_v=20251008205146"></script>
+</body>
+
+</html>

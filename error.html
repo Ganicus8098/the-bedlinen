@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>HomePage</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<!-- <style>body{opacity: 0;}</style> -->
+	<link rel="stylesheet" href="css/style.min.css?_v=20251008205146">
+	<link rel="icon" type="image/png" href="img/favicons/favicon-96x96.webp" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="img/favicons/favicon.svg" />
+	<link rel="shortcut icon" href="img/favicons/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.webp" />
+	<link rel="manifest" href="img/favicons/site.webmanifest" />
+	<!-- <meta name="robots" content="noindex, nofollow"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- link for font cabinet gratesk-->
+	<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@300,400,500,700,800&display=swap&_v=20251008205146" rel="stylesheet">
+</head>
+<div id="popup-profile" aria-hidden="true" class="popup">
+	<div class="popup__wrapper">
+		<div class="popup__content">
+			<button data-close type="button" class="popup__close">
+				<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+					<path d="M15.5492 1.79917C16.2814 1.06694 17.4686 1.06694 18.2008 1.79917C18.9331 2.5314 18.9331 3.71859 18.2008 4.45082L12.7069 9.94475C12.6764 9.97525 12.6764 10.0247 12.7069 10.0552L18.2008 15.5492C18.9331 16.2814 18.9331 17.4686 18.2008 18.2008C17.4686 18.9331 16.2814 18.9331 15.5492 18.2008L10.0552 12.7069C10.0247 12.6764 9.97525 12.6764 9.94475 12.7069L4.45082 18.2008C3.71859 18.9331 2.5314 18.9331 1.79917 18.2008C1.06694 17.4686 1.06694 16.2814 1.79917 15.5492L7.29312 10.0552C7.32362 10.0247 7.32362 9.97525 7.29312 9.94475L1.79917 4.45082C1.06694 3.71859 1.06694 2.5314 1.79917 1.79917C2.5314 1.06694 3.71859 1.06694 4.45082 1.79917L9.94475 7.29312C9.97525 7.32362 10.0247 7.32362 10.0552 7.29312L15.5492 1.79917Z" fill="#375b68" />
+				</svg>
+			</button>
+			<div class="popup__text">
+				<form action="#" class="popup__form form">
+					<div class="form__name-input">
+						<input autocomplete="off" type="text" name="form[]" data-error="Error" placeholder="Your name" class="input">
+					</div>
+					<div class="form__mail-input">
+						<input data-error="Incorrect email entered" data-required="email" type="text" name="form[]" placeholder="Your email" class="input">
+					</div>
+					<div class="form__line">
+						<input autocomplete="off" type="password" name="form[]" value="123456" placeholder="Your name" class="input">
+						<button class="form__viewpass" type="button"></button>
+					</div>
+					<button type="submit" class="form__btn-send">Send</button>
+				</form>
+			</div>
+		</div>
+	</div>
+</div>
+
+<body>
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__menu menu">
+					<nav class="menu__body">
+						<ul class="menu__list">
+							<li class="menu__item"><a href="index.html" class="menu__link menu__link-icon">Home</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">About</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">Payment</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">Catalog</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">Shop</a></li>
+							<li class="menu__item"><a href="error.html" class="menu__link">Blog</a></li>
+						</ul>
+					</nav>
+					<button type="button" class="menu__icon icon-menu"><span></span></button>
+				</div>
+				<div class="header__info-items">
+					<a href="cart.html" class="header__btn-buscket" id="js-cart-link" aria-label="Перейти в корзину">
+						<div class="header__image-item header__image-item-buscket">
+							<img src="img/header/shopping.svg" alt="Иконка корзины" class="header__image">
+						</div>
+						<span class="header__cart-count" id="js-cart-count" aria-live="polite">0</span>
+					</a>
+					<a href="#" data-popup="#popup-profile" class="header__btn-profile">
+						<div class="header__image-item header__image-item-profile">
+							<img src="img/header/profile.svg" alt="Иконка профиля" class="header__image">
+						</div>
+					</a>
+					<button type="button" class="header__btn-lang" id="profileBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="profileMenu" aria-label="Open langs menu">
+						<div class="header__image-item header__image-item-lang">
+							<img src="img/header/language.svg" alt="The icon of globe" class="header__image">
+						</div>
+						<ul class="header__sub-menu" id="profileMenu" role="menu" aria-label="Меню профиля" data-open="false">
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">Russian</a>
+							</li>
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">French</a>
+							</li>
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">German</a>
+							</li>
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">Italian</a>
+							</li>
+							<li class="header__sub-item" role="none">
+								<a class="header__link-lang" role="menuitem" tabindex="-1" href="error.html">Spanish</a>
+							</li>
+						</ul>
+					</button>
+				</div>
+			</div>
+		</header>
+		<main class="page-error">
+			<div class="error">
+				<div class="error__image-item">
+					<img src="img/main/404/bg-image.webp" alt="The picture of beautiful pillow" class="error__image">
+				</div>
+				<div class="error__container">
+					<div class="error__content">
+						<div class="error__title">
+							<h1>404</h1>
+						</div>
+						<span>Oops! We can't find that page</span>
+						<div class="error__text">
+							<p>It seems you've lost your way among the feathers and clouds! Please return to the homepage.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+		<footer class="footer">
+			<div class="footer__image-item">
+				<img src="img/footer/footer-bg.webp" alt="The picture of footers background" class="footer__image">
+			</div>
+			<div class="footer__container">
+				<div class="footer__card-items">
+					<div class="footer__card-item">
+						<div class="card-widget">
+							<div class="card-widget__title">
+								<h2>About</h2>
+							</div>
+							<div class="card-widget__body">
+								<ul class="card-widget__list">
+									<li><a href="error.html" class="card-widget__link">Our Story</a></li>
+									<li><a href="error.html" class="card-widget__link">Our Impact</a></li>
+									<li><a href="error.html" class="card-widget__link"><span>FAQ</span></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__card-item">
+						<div class="card-widget">
+							<div class="card-widget__title">
+								<h2>Customer recourses</h2>
+							</div>
+							<div class="card-widget__body">
+								<ul class="card-widget__list">
+									<li><a href="error.html" class="card-widget__link">E-Catalog</a></li>
+									<li><a href="error.html" class="card-widget__link">Request Catalog</a></li>
+									<li><a href="error.html" class="card-widget__link">Support</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__card-item">
+						<div class="card-widget">
+							<div class="card-widget__title">
+								<h2>Services</h2>
+							</div>
+							<div class="card-widget__body">
+								<ul class="card-widget__list">
+									<li><a href="error.html" class="card-widget__link">Delivery & Shipping</a></li>
+									<li><a href="error.html" class="card-widget__link">Returns</a></li>
+									<li><a href="error.html" class="card-widget__link">Guarantee</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="footer__card-item">
+						<div class="card-widget">
+							<div class="card-widget__title">
+								<h2>Address</h2>
+							</div>
+							<div class="card-widget__body">
+								<ul class="card-widget__list">
+									<li>
+										<a href="#" class="card-widget__link card-widget__link_map card-widget__link_map-col">12 Jhon
+											Avenue #2, New York</a>
+									</li>
+									<li>
+										<a href="mailto:sleepy@shop.com" class="card-widget__link card-widget__link_mail card-widget__link_mail-col">sleepy@shop.com</a>
+									</li>
+									<li>
+										<a href="tel:483539999594" class="card-widget__link card-widget__link_phone card-widget__link_phone-col">+48 353
+											999-95-94</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer__socials socials">
+					<div class="socials__title">
+						<h3>Social Media:</h3>
+					</div>
+					<ul class="socials__list">
+						<li>
+							<a href="https://www.linkedin.com/feed/" class="socials__link">
+								<div class="socials__image-item">
+									<img src="img/footer/linked.svg" alt="The icon of linkedin company" class="socials__image">
+								</div>
+								<div class="socials__image-item-col">
+									<img src="img/footer/linked-col.svg" alt="The icon of linkedin company" class="socials__image-col">
+								</div>
+							</a>
+						</li>
+						<li>
+							<a href="https://ru.pinterest.com/" class="socials__link">
+								<div class="socials__image-item">
+									<img src="img/footer/pinterest.svg" alt="The icon of pinterest company" class="socials__image">
+								</div>
+								<div class="socials__image-item-col">
+									<img src="img/footer/pinterest-col.svg" alt="The icon of pinterest company" class="socials__image-col">
+								</div>
+							</a>
+						</li>
+						<li>
+							<a href="https://www.instagram.com/" class="socials__link">
+								<div class="socials__image-item">
+									<img src="img/footer/instagram.svg" alt="The icon of instagram company" class="socials__image">
+								</div>
+								<div class="socials__image-item-col">
+									<img src="img/footer/instagram-col.svg" alt="The icon of instagram company" class="socials__image-col">
+								</div>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer__copywrites copywrites">
+				<div class="copywrites__info copywrites__info_create">
+					<div class="copywrites__text copywrites__text_create">
+						<p>Created by</p>
+					</div>
+					<a href="https://ganicus8098.github.io/my-portfo/" class="copywrites__link">
+						<div class="copywrites__image-item">
+							<img src="img/footer/wsd-logo.svg" alt="The picture of Web-site development company's logo" class="copywrites__image">
+						</div>
+					</a>
+				</div>
+				<div class="copywrites__info">
+					<div class="copywrites__text">
+						<p>Copyright 2025 Sleepy Shop . All Rights Reserved.</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+	<script src="js/app.min.js?_v=20251008205146"></script>
+</body>
+
+</html>
